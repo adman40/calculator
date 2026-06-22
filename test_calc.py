@@ -1,6 +1,7 @@
 import unittest
 from calc import Calc
 
+
 class TestCalc(unittest.TestCase):
 
     def setUp(self):
@@ -17,9 +18,9 @@ class TestCalc(unittest.TestCase):
 
     def test_pow(self):
         self.assertEqual(self.calc.pow(2, 2), 4)
-    
+
     def test_div(self):
         self.assertEqual(self.calc.div(10, 2), 5)
-    
+
     def test_sqrt(self):
         self.assertEqual(self.calc.sqrt(16), 4)
